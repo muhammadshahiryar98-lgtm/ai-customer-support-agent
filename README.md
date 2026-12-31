@@ -90,3 +90,15 @@ The system will be a standalone web application integrated with a business websi
 
 8. Conclusion
 AI Customer Support Agent will improve customer experience by providing fast, accurate, and 24/7 support while reducing cost for businesses.
+Project Title: AI Customer Support Agent Using Artificial Intelligence
+
+(SDD)
+This project is an AI-based customer support system designed to automatically respond to customer queries and provide helpful solutions. The system uses Artificial Intelligence to understand customer questions and generate relevant responses. It aims to provide fast, accurate, and 24/7 customer support, reduce manual workload, and improve customer satisfaction.
+
+Main Features:
+
+1. Automatic responses to customer questions.
+2. AI-based query understanding.
+3. Quick and helpful solutions.
+4. 24/7 customer support.
+5. User-friendly interface.
